@@ -1,0 +1,13 @@
+// Cloudflare: publikacja strony fizjoala.pl (statyczne pliki z folderu site/).
+// Nazwa musi być taka sama jak nazwa projektu w panelu Cloudflare.
+// Każdy push do gałęzi main na GitHubie = automatyczna publikacja (Workers Builds).
+{
+  "name": "fizjoala",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    // /polityka-prywatnosci serwuje polityka-prywatnosci.html, /blog/ serwuje blog/index.html
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

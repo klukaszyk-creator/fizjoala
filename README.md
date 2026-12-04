@@ -7,23 +7,25 @@ Docelowa domena: **fizjoala.pl**.
 
 | Folder | Zawartość |
 |---|---|
-| `motyw/fizjoala/` | Motyw blokowy WordPress (FSE): sekcje strony, formularz zapytań o trening, newsletter, reelsy z Instagrama, blog, FAQ, polityka prywatności, ustawienia w panelu (Ustawienia → FizjoAla). |
-| `podglad/` | Statyczny podgląd strony w jednym pliku HTML (bez działających formularzy). |
-| `docs/INSTRUKCJA.md` | Instalacja krok po kroku: hosting, domena, motyw, e-maile, newsletter, SEO. |
+| `site/` | **Strona fizjoala.pl** (statyczna, jak Strefa Tempa): strona główna, blog, polityka prywatności, 404, ikony, sitemap. Publikuje ją Cloudflare przy każdym pushu do `main`. |
+| `wrangler.jsonc` | Konfiguracja Cloudflare Workers (nazwa projektu `fizjoala`, pliki z `site/`). |
+| `integracje/google-apps-script.gs` | Formularz zapytań i newsletter → Arkusz Google + powiadomienie e-mail. |
+| `tresci/` | Treści w Markdown: `blog/*.md` (8 szkiców do napisania przez Alę) i `polityka-prywatnosci.md`. |
+| `narzedzia/zbuduj-strone.py` | Buduje blog, politykę, 404 i `sitemap.xml` z `tresci/`. |
+| `narzedzia/obrobka_zdjec.py` | Kadruje i wyrównuje kolor nowych zdjęć. |
+| `docs/WDROZENIE.md` | **Wdrożenie krok po kroku**: Arkusz Google, Cloudflare, domena OVH, poczta, Search Console, Profil firmy w Google. |
 | `docs/ZDJECIA.md`, `docs/PRZEGLAD.jpg` | Które zdjęcie jest w którym miejscu strony. |
-| `narzedzia/` | `spakuj.sh` buduje `fizjoala.zip` do wgrania w WordPressie; `obrobka_zdjec.py` kadruje i wyrównuje kolor nowych zdjęć. |
+| `motyw/fizjoala/` | Zapasowo: motyw WordPress z tą samą szatą (np. gdyby kiedyś był potrzebny sklep WooCommerce). Instrukcja: `docs/INSTRUKCJA.md`, paczka: `narzedzia/spakuj.sh`. |
 
 ## Szybki start
 
 ```bash
-./narzedzia/spakuj.sh
+python3 -m pip install markdown
+python3 narzedzia/zbuduj-strone.py
+cd site && python3 -m http.server 8000
 ```
 
-Potem w WordPressie: **Wygląd → Motywy → Dodaj nowy → Wyślij motyw** i wybierz `fizjoala.zip`. Po włączeniu motyw sam tworzy strony, menu, kategorie bloga i szkice wpisów. Szczegóły w `docs/INSTRUKCJA.md`.
-
-## Wymagania
-
-WordPress 6.6+, PHP 7.4+ (zalecane 8.2). Bez wtyczek; opcjonalnie WP Mail SMTP, MailerLite, Yoast/Rank Math, WooCommerce.
+Wdrożenie: `docs/WDROZENIE.md`.
 
 ## Paleta
 
@@ -36,4 +38,4 @@ WordPress 6.6+, PHP 7.4+ (zalecane 8.2). Bez wtyczek; opcjonalnie WP Mail SMTP, 
 | Pudrowy róż | `#EBD3C8` | akcent, odcienie skóry i strojów |
 | Śliwka | `#7A4F4A` | spodnie klientek, akcent tekstu |
 
-Fonty: Fraunces i Figtree, hostowane w motywie (bez Google Fonts).
+Fonty: Fraunces i Figtree, hostowane lokalnie w `site/assets/fonts/` (bez Google Fonts).
