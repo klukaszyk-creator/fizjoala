@@ -1,6 +1,6 @@
 # FizjoAla
 
-Strona **Alicji Łukaszyk**: fizjoterapeutki i trenerki kobiet w ciąży i po porodzie, Core Place, Poznań-Marcelin.
+Strona **Alicji Łukaszyk**: fizjoterapeutki i trenerki kobiet w ciąży i po porodzie, CorePlace, Poznań-Marcelin.
 Docelowa domena: **fizjoala.pl**.
 
 ## Co jest w repozytorium

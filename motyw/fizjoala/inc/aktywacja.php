@@ -142,7 +142,7 @@ function fa_tresc_polityki() {
 		. $h( 'Jakie dane zbieram i po co' )
 		. $p( '<strong>Formularz zapytania o trening:</strong> imię, telefon, e-mail, rodzaj treningu i preferowane terminy. Przetwarzam je, żeby odpowiedzieć na zapytanie i ustalić termin (art. 6 ust. 1 lit. f RODO). Formularz nie zbiera informacji o zdrowiu — omawiamy je na spotkaniu.' )
 		. $p( '<strong>Newsletter:</strong> adres e-mail, na podstawie Twojej zgody (art. 6 ust. 1 lit. a RODO). Zgodę możesz wycofać w każdej chwili, klikając link w wiadomości.' )
-		. $p( '<strong>Zapisy na zajęcia grupowe</strong> odbywają się w systemie Fitssey. Tam obowiązuje polityka prywatności Fitssey i Core Place.' )
+		. $p( '<strong>Zapisy na zajęcia grupowe</strong> odbywają się w systemie Fitssey. Tam obowiązuje polityka prywatności Fitssey i CorePlace.' )
 		. $h( 'Komu przekazuję dane' )
 		. $p( 'Firmie hostingowej, dostawcy newslettera (MailerLite) oraz — tylko gdy klikniesz „Odtwórz” przy filmie — Instagramowi (Meta).' )
 		. $h( 'Jak długo przechowuję dane' )

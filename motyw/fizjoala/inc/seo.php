@@ -22,7 +22,7 @@ add_action(
 			return;
 		}
 		if ( ! fa_jest_wtyczka_seo() ) {
-			$opis = 'Trening w ciąży i po porodzie w Poznaniu. Alicja Łukaszyk — fizjoterapeutka, trenerka i mama. Treningi indywidualne i w parach, także z dzieckiem, w Core Place na Marcelinie.';
+			$opis = 'Trening w ciąży i po porodzie w Poznaniu. Alicja Łukaszyk — fizjoterapeutka, trenerka i mama. Treningi indywidualne i w parach, także z dzieckiem, w CorePlace na Marcelinie.';
 			printf( '<meta name="description" content="%s">' . "\n", esc_attr( $opis ) );
 			printf( '<meta property="og:title" content="%s">' . "\n", esc_attr( get_bloginfo( 'name' ) ) );
 			printf( '<meta property="og:description" content="%s">' . "\n", esc_attr( $opis ) );

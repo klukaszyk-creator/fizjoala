@@ -18,6 +18,6 @@ Każde zdjęcie jest wykadrowane pod swoje miejsce (twarze w górnej części ka
 | reel-trening.webp | Okładka reela „Wpadnij na wspólny trening” | IMG_9245.PNG |
 | reel-plecy.webp | Okładka reela „SOS dla pleców” | IMG_7956.PNG |
 | g1–g7.webp | Galeria pod reelsami | 1000089528, IMG_8246, 1000089545, 1000044012, IMG_9246, IMG_8737 |
-| g5.webp | Sekcja „Gdzie trenujemy” | 1000089532.JPG (logo Core Place) |
+| g5.webp | Sekcja „Gdzie trenujemy” | 1000089532.JPG (logo CorePlace) |
 
 Podmiana: wgraj nowe zdjęcie w Wygląd → Edytor (kliknij obraz → Zamień) albo podmień plik o tej samej nazwie w `assets/img/` motywu.

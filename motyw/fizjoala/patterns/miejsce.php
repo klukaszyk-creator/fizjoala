@@ -3,7 +3,7 @@
  * Title: Gdzie trenujemy
  * Slug: fizjoala/miejsce
  * Categories: fizjoala
- * Description: Adres Core Place, telefon, trasa i grafik.
+ * Description: Adres CorePlace, telefon, trasa i grafik.
  */
 ?>
 <!-- wp:group {"tagName":"section","anchor":"kontakt","className":"fa-band fa-dark","layout":{"type":"constrained","contentSize":"1200px"}} -->
@@ -14,8 +14,12 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
-<h2 class="wp-block-heading">Core Place, <em>Poznań-Marcelin</em></h2>
+<h2 class="wp-block-heading">CorePlace, <em>Poznań-Marcelin</em></h2>
 <!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[fa_studio_nazwa] to kameralne studio treningowe, fizjoterapii i osteopatii na poznańskim Marcelinie.</p>
+<!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"fa-addr"} -->
 <p class="fa-addr"><strong>[fa_studio]</strong><br>tel. [fa_telefon]<br>[fa_email]</p>
@@ -23,7 +27,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-pudrowy"} -->
-<div class="wp-block-button is-style-pudrowy"><a class="wp-block-button__link wp-element-button" href="https://www.google.com/maps/search/?api=1&amp;query=Core+Place+Wa%C5%82brzyska+5+Pozna%C5%84" target="_blank" rel="noreferrer noopener">Wyznacz trasę ↗</a></div>
+<div class="wp-block-button is-style-pudrowy"><a class="wp-block-button__link wp-element-button" href="https://www.google.com/maps/search/?api=1&amp;query=CorePlace+Wa%C5%82brzyska+5+Pozna%C5%84" target="_blank" rel="noreferrer noopener">Wyznacz trasę ↗</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
@@ -34,7 +38,7 @@
 
 <!-- wp:column {"verticalAlignment":"center"} -->
 <div class="wp-block-column is-vertically-aligned-center"><!-- wp:image {"sizeSlug":"large","className":"fa-wide-pic"} -->
-<figure class="wp-block-image size-large fa-wide-pic"><img src="<?php echo fa_img( 'g5.webp' ); ?>" alt="Alicja na piłce w strefie treningowej Core Place, nad nią logo studia"/></figure>
+<figure class="wp-block-image size-large fa-wide-pic"><img src="<?php echo fa_img( 'g5.webp' ); ?>" alt="Alicja na piłce w strefie treningowej CorePlace, nad nią logo studia"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></section>

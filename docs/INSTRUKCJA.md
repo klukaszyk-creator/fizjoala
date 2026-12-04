@@ -2,10 +2,22 @@
 
 Motyw WordPress: `fizjoala.zip` (budujesz go poleceniem `narzedzia/spakuj.sh` albo bierzesz gotowy plik z czatu).
 
-## 1. Hosting i domena
-1. Kup hosting z WordPressem (np. polski: home.pl, cyber_Folks, LH.pl, nazwa.pl). Wymagania: PHP 7.4+ (najlepiej 8.2), certyfikat SSL (darmowy Let's Encrypt).
-2. Kup domenę **fizjoala.pl** (najwygodniej u tego samego dostawcy, wtedy DNS ustawia się sam).
-3. Zainstaluj WordPressa z panelu hostingu (instalator „1 klik”). Język: **polski**. Tytuł witryny: **FizjoAla — Alicja Łukaszyk** (motyw ustawi go sam, jeśli zostawisz domyślny).
+## 1. Hosting i domena (OVH)
+Domena **fizjoala.pl** jest w OVH.
+
+**A. Hosting też w OVH (najprościej):**
+1. Panel OVH → **Web Cloud → Hosting** → zamów hosting (wystarczy najmniejszy plan z WordPressem; PHP 8.2).
+2. Przy zamówieniu wybierz domenę **fizjoala.pl**. OVH sam ustawi DNS i darmowy certyfikat SSL (Let's Encrypt).
+3. W hostingu: **Moduły w 1 kliknięciu → Dodaj moduł → WordPress**, domena fizjoala.pl, język **polski**.
+4. Po instalacji włącz SSL (zakładka **Multisite** → przy domenie „SSL” → włącz) i sprawdź, że strona otwiera się pod `https://fizjoala.pl`.
+
+**B. Hosting u innej firmy:**
+1. W panelu hostingu dodaj domenę fizjoala.pl i odczytaj adres IP serwera (albo jego serwery DNS).
+2. Panel OVH → **Web Cloud → Nazwy domen → fizjoala.pl → Strefa DNS**: zmień rekord **A** dla `fizjoala.pl` i `www` na IP hostingu
+   (albo w zakładce **Serwery DNS** wpisz serwery DNS hostingu).
+3. Zmiana działa po kilku godzinach (maks. do 24–48 h). Potem w hostingu włącz SSL i zainstaluj WordPressa (język **polski**).
+
+Tytuł witryny: **FizjoAla — Alicja Łukaszyk** (motyw ustawi go sam, jeśli zostawisz domyślny).
 
 ## 2. Wgranie motywu
 1. Kokpit WordPressa → **Wygląd → Motywy → Dodaj nowy motyw → Wyślij motyw na serwer**.
@@ -20,9 +32,9 @@ Motyw WordPress: `fizjoala.zip` (budujesz go poleceniem `narzedzia/spakuj.sh` al
 ## 3. Ustawienia (najważniejsze)
 **Ustawienia → FizjoAla**. Tu zmieniasz bez dotykania kodu:
 - e-mail, na który przychodzą zapytania,
-- telefon, adres studia, **kod pocztowy studia** (do uzupełnienia),
+- telefon, adres i strona studia, **kod pocztowy studia** (do uzupełnienia),
 - link do Fitssey (zajęcia grupowe),
-- dane firmy: nazwa, **adres firmy z CEIDG** (do uzupełnienia), NIP,
+- dane firmy: nazwa, adres rejestrowy, NIP (już wpisane),
 - ceny (250 zł / 360 zł),
 - reelsy z Instagrama: jedna linia na reel w formacie
   `link | tytuł | opis | zdjęcie-okładka.webp`,
@@ -39,7 +51,7 @@ Motyw WordPress: `fizjoala.zip` (budujesz go poleceniem `narzedzia/spakuj.sh` al
 ## 5. Żeby e-maile docierały (ważne!)
 Bez tego powiadomienia często lądują w spamie.
 1. Wtyczki → Dodaj nową → **WP Mail SMTP** → zainstaluj i włącz.
-2. Skonfiguruj wysyłkę przez skrzynkę Gmail (opcja „Google / Gmail”) albo przez pocztę z hostingu (np. kontakt@mamanafizjo.pl).
+2. Skonfiguruj wysyłkę przez skrzynkę Gmail (opcja „Google / Gmail”) albo przez pocztę z hostingu (np. kontakt@fizjoala.pl: w OVH skrzynkę zakładasz w **Web Cloud → E-maile**, dane SMTP: `ssl0.ovh.net`, port 465).
 3. Wyślij e-mail testowy z ustawień wtyczki.
 
 ## 6. Newsletter

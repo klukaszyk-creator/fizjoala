@@ -14,20 +14,22 @@ function fa_domyslne() {
 	return array(
 		'email_powiadomien' => 'alicjalukaszyktrener@gmail.com',
 		'telefon'           => '512 339 826',
-		'studio_nazwa'      => 'Core Place',
+		'studio_nazwa'      => 'CorePlace Studio Treningowe',
+		'studio_strona'     => 'https://coreplace.pl/',
 		'studio_ulica'      => 'ul. Wałbrzyska 5/28',
 		'studio_kod'        => '',
 		'studio_miasto'     => 'Poznań',
+		'studio_dzielnica'  => 'Marcelin',
 		'fitssey'           => 'https://app.fitssey.com/coreplace/frontoffice',
 		'instagram'         => 'mamanafizjo',
 		'firma'             => 'Alicja Łukaszyk',
 		'nip'               => '7792567765',
-		'adres_firmy'       => '',
+		'adres_firmy'       => 'ul. Jeleniogórska 1/3c lok. 131, 60-178 Poznań',
 		'cena_indywidualny' => '250 zł',
 		'cena_para'         => '360 zł',
 		'mailerlite_klucz'  => '',
 		'mailerlite_grupa'  => '',
-		'reelsy'            => "https://www.instagram.com/reel/DgAJq_wAvuo/ | Moja historia porodu | Opowiadałam ją setki razy, ale to pierwszy raz bez wyrzutów sumienia. | reel-historia.webp\nhttps://www.instagram.com/reel/DgFVFNDgJRO/ | Pierwsza konsultacja po porodzie | To nie tylko ocena brzucha i dna miednicy. To przede wszystkim spotkanie z Tobą. | reel-konsultacja.webp\nhttps://www.instagram.com/reel/DgaoKKagSCI/ | Wpadnij na wspólny trening | Tak wygląda trening w małej grupie w Core Place. | reel-trening.webp\nhttps://www.instagram.com/reel/Dd84nJdgSR4/ | SOS dla rodzicielskich pleców | Kilka ruchów, które odciążą plecy po całym dniu noszenia dziecka. | reel-plecy.webp",
+		'reelsy'            => "https://www.instagram.com/reel/DgAJq_wAvuo/ | Moja historia porodu | Opowiadałam ją setki razy, ale to pierwszy raz bez wyrzutów sumienia. | reel-historia.webp\nhttps://www.instagram.com/reel/DgFVFNDgJRO/ | Pierwsza konsultacja po porodzie | To nie tylko ocena brzucha i dna miednicy. To przede wszystkim spotkanie z Tobą. | reel-konsultacja.webp\nhttps://www.instagram.com/reel/DgaoKKagSCI/ | Wpadnij na wspólny trening | Tak wygląda trening w małej grupie w CorePlace. | reel-trening.webp\nhttps://www.instagram.com/reel/Dd84nJdgSR4/ | SOS dla rodzicielskich pleców | Kilka ruchów, które odciążą plecy po całym dniu noszenia dziecka. | reel-plecy.webp",
 	);
 }
 
@@ -49,9 +51,11 @@ function fa_pola() {
 		'email_powiadomien' => array( 'E-mail do powiadomień', 'email', 'Tu przychodzą zapytania o trening. Włącz powiadomienia Gmaila w telefonie, żeby widzieć je od razu.' ),
 		'telefon'           => array( 'Telefon', 'text', '' ),
 		'studio_nazwa'      => array( 'Studio', 'text', '' ),
+		'studio_strona'     => array( 'Strona studia', 'url', '' ),
 		'studio_ulica'      => array( 'Ulica studia', 'text', '' ),
 		'studio_kod'        => array( 'Kod pocztowy studia', 'text', 'Uzupełnij — trafi do danych dla Google.' ),
 		'studio_miasto'     => array( 'Miasto', 'text', '' ),
+		'studio_dzielnica'  => array( 'Dzielnica', 'text', 'Pokazywana w nawiasie po mieście.' ),
 		'fitssey'           => array( 'Link do grafiku Fitssey', 'url', '' ),
 		'instagram'         => array( 'Instagram (nazwa konta, bez @)', 'text', '' ),
 		'firma'             => array( 'Nazwa firmy', 'text', 'Do stopki i polityki prywatności.' ),
@@ -142,7 +146,15 @@ add_shortcode( 'fa_cena', fn( $a ) => esc_html( fa_opcja( 'para' === ( $a['typ']
 add_shortcode( 'fa_fitssey', fn() => esc_url( fa_opcja( 'fitssey' ) ) );
 add_shortcode(
 	'fa_studio',
-	fn() => esc_html( fa_opcja( 'studio_ulica' ) . ', ' . fa_opcja( 'studio_miasto' ) )
+	fn() => esc_html( fa_opcja( 'studio_ulica' ) . ', ' . fa_opcja( 'studio_miasto' ) . ( fa_opcja( 'studio_dzielnica' ) ? ' (' . fa_opcja( 'studio_dzielnica' ) . ')' : '' ) )
+);
+add_shortcode(
+	'fa_studio_nazwa',
+	function () {
+		$nazwa = esc_html( fa_opcja( 'studio_nazwa' ) );
+		$url   = fa_opcja( 'studio_strona' );
+		return $url ? '<a href="' . esc_url( $url ) . '" target="_blank" rel="noopener">' . $nazwa . '</a>' : $nazwa;
+	}
 );
 add_shortcode(
 	'fa_firma',

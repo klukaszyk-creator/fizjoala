@@ -23,7 +23,7 @@
 
 <!-- wp:gallery {"columns":6,"linkTo":"none","sizeSlug":"large","className":"fa-gallery"} -->
 <figure class="wp-block-gallery has-nested-images columns-6 is-cropped fa-gallery"><!-- wp:image {"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="<?php echo fa_img( 'g1.webp' ); ?>" alt="Alicja na piłce z modelem miednicy w Core Place"/></figure>
+<figure class="wp-block-image size-large"><img src="<?php echo fa_img( 'g1.webp' ); ?>" alt="Alicja na piłce z modelem miednicy w CorePlace"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"sizeSlug":"large"} -->

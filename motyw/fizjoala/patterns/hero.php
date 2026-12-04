@@ -18,7 +18,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"fa-lead"} -->
-<p class="fa-lead">Nie lubię określenia „powrót do formy”. Twoje ciało się zmieniło, prawdopodobnie Ty też. Trenuję z kobietami w ciąży i po porodzie w Core Place na poznańskim Marcelinie, tak żebyś po każdym treningu wychodziła naładowana energią.</p>
+<p class="fa-lead">Nie lubię określenia „powrót do formy”. Twoje ciało się zmieniło, prawdopodobnie Ty też. Trenuję z kobietami w ciąży i po porodzie w CorePlace na poznańskim Marcelinie, tak żebyś po każdym treningu wychodziła naładowana energią.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
@@ -41,14 +41,14 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p><strong>Core Place</strong><br>Poznań-Marcelin</p>
+<p><strong>CorePlace</strong><br>Poznań-Marcelin</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"verticalAlignment":"center","width":"45%","className":"fa-hero-pic"} -->
 <div class="wp-block-column is-vertically-aligned-center fa-hero-pic" style="flex-basis:45%"><!-- wp:image {"sizeSlug":"large","className":"is-style-portret"} -->
-<figure class="wp-block-image size-large is-style-portret"><img src="<?php echo fa_img( 'hero.webp' ); ?>" alt="Alicja Łukaszyk z modelem miednicy w studiu Core Place"/></figure>
+<figure class="wp-block-image size-large is-style-portret"><img src="<?php echo fa_img( 'hero.webp' ); ?>" alt="Alicja Łukaszyk z modelem miednicy w studiu CorePlace"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"className":"fa-badge"} -->
