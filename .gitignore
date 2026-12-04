@@ -1,0 +1,7 @@
+# Paczka motywu: budowana skryptem narzedzia/spakuj.sh
+*.zip
+# Oryginalne zdjęcia i nagrania trzymamy poza repozytorium (rozmiar, wizerunek klientek)
+zrodla/
+*.heic
+*.HEIC
+.DS_Store

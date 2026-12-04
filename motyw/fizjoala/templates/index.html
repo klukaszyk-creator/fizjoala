@@ -1,0 +1,45 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","className":"fa-header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"fa-band","layout":{"type":"constrained","contentSize":"1200px"}} -->
+<main class="wp-block-group fa-band"><!-- wp:group {"className":"fa-head","layout":{"type":"default"}} -->
+<div class="wp-block-group fa-head"><!-- wp:paragraph {"className":"fa-kicker"} -->
+<p class="fa-kicker">Blog</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Odpowiedzi na pytania, <em>które zadajesz sobie nocą.</em></h1>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId":31,"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"className":"fa-posts"} -->
+<div class="wp-block-query fa-posts"><!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+<!-- wp:group {"className":"fa-post","layout":{"type":"default"}} -->
+<div class="wp-block-group fa-post"><!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3"} /-->
+
+<!-- wp:post-terms {"term":"category","className":"fa-tag"} /-->
+
+<!-- wp:post-title {"level":2,"isLink":true,"className":"fa-post-title"} /-->
+
+<!-- wp:post-excerpt {"moreText":"Czytaj dalej →"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"}} -->
+<!-- wp:query-pagination-previous {"label":"Nowsze"} /-->
+
+<!-- wp:query-pagination-numbers /-->
+
+<!-- wp:query-pagination-next {"label":"Starsze"} /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Nic tu jeszcze nie ma. Pierwsze wpisy już wkrótce.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></main>
+<!-- /wp:group -->
+
+<!-- wp:pattern {"slug":"fizjoala/newsletter"} /-->
+
+<!-- wp:template-part {"slug":"footer","tagName":"div"} /-->
