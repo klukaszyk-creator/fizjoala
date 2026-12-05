@@ -137,6 +137,8 @@ def strona(tytul, opis, url, tresc, extra_head="", noindex=False, aktywny=""):
  <p class="legal">© 2026 Alicja Łukaszyk · ul. Jeleniogórska 1/3c lok. 131, 60-178 Poznań · NIP 7792567765 · <a href="/polityka-prywatnosci">Polityka prywatności</a></p>
 </footer>
 <script src="/assets/main.js?v={WERSJA}" defer></script>
+<!-- Cloudflare Web Analytics (bez cookies) -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "8edbfb4d0e55470299e072d8c28fd938"}}'></script>
 </body>
 </html>
 """
