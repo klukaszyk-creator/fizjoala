@@ -140,7 +140,9 @@ if (news) {
   });
 }
 
-// Reelsy: odtwarzanie na stronie w okienku (Instagram ładuje się dopiero po kliknięciu)
+// Reelsy: odtwarzanie na stronie w okienku.
+// Jeśli reel ma plik wideo (data-video), film startuje od razu po kliknięciu.
+// Bez pliku: osadzony odtwarzacz Instagrama (ładuje się dopiero po kliknięciu, start wymaga kliknięcia „play”).
 const reelBox = $("#reelBox");
 if (reelBox && typeof reelBox.showModal === "function") {
   const ramka = $(".reel-frame", reelBox);
@@ -148,7 +150,10 @@ if (reelBox && typeof reelBox.showModal === "function") {
   let ostatni = null;
   const zamknij = () => reelBox.close();
   reelBox.addEventListener("close", () => {
-    ramka.innerHTML = ""; // zatrzymuje film
+    const v = $("video", ramka);
+    if (v) v.pause();
+    ramka.replaceChildren(); // zatrzymuje film i zwalnia pamięć
+    reelBox.classList.remove("is-video");
     if (ostatni) ostatni.focus();
   });
   $("#reelClose").addEventListener("click", zamknij);
@@ -159,12 +164,28 @@ if (reelBox && typeof reelBox.showModal === "function") {
       e.preventDefault();
       ostatni = a;
       ig.href = a.href;
-      const f = document.createElement("iframe");
-      f.src = `https://www.instagram.com/reel/${encodeURIComponent(a.dataset.reel)}/embed/`;
-      f.title = a.querySelector(".cap").firstChild.textContent.trim();
-      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
-      f.setAttribute("allowfullscreen", "");
-      ramka.replaceChildren(f);
-      reelBox.showModal();
+      const tytul = a.querySelector(".cap").firstChild.textContent.trim();
+      if (a.dataset.video) {
+        const v = document.createElement("video");
+        v.src = a.dataset.video;
+        v.poster = a.querySelector("img").currentSrc || a.querySelector("img").src;
+        v.controls = true;
+        v.playsInline = true;
+        v.preload = "auto";
+        v.setAttribute("aria-label", tytul);
+        ramka.replaceChildren(v);
+        reelBox.classList.add("is-video");
+        reelBox.showModal();
+        // Kliknięcie użytkownika pozwala odtworzyć z dźwiękiem; gdyby przeglądarka odmówiła, startujemy wyciszeni.
+        v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
+      } else {
+        const f = document.createElement("iframe");
+        f.src = `https://www.instagram.com/reel/${encodeURIComponent(a.dataset.reel)}/embed/`;
+        f.title = tytul;
+        f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+        f.setAttribute("allowfullscreen", "");
+        ramka.replaceChildren(f);
+        reelBox.showModal();
+      }
     }));
 }
