@@ -3,7 +3,7 @@
 // Adres aplikacji internetowej Google Apps Script (kończy się na /exec).
 // Instrukcja: docs/WDROZENIE.md, krok 1 „Arkusz Google”.
 // Dopóki jest pusty, formularze tylko sprawdzają dane i pokazują komunikat testowy.
-const ENDPOINT = "";
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbyZL2fhYM0A1A190XLJ0wyoHzmL0en5_GAownL8zl7orFCiji70nhIiut0Na6pcTxse/exec";
 
 const $ = (s, el = document) => el.querySelector(s);
 
