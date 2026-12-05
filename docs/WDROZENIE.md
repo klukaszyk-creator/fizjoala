@@ -145,3 +145,14 @@ cd site && python3 -m http.server 8000
 ```
 
 i wejdź na http://localhost:8000.
+
+---
+
+## Stan konfiguracji (5 grudnia 2026)
+
+- Worker `fizjoala` (Workers Builds z repo `fizjoala`, gałąź `main`, deploy `npx wrangler deploy`). Adres zapasowy: fizjoala.k-lukaszyk-biz.workers.dev.
+- Custom domains: `fizjoala.pl` i `www.fizjoala.pl`. Redirect Rule `www na apex`: `(http.host eq "www.fizjoala.pl")` → `concat("https://fizjoala.pl", http.request.uri.path)`, 301, z query stringiem.
+- DNS w Cloudflare (serwery `elliott` i `marissa.ns.cloudflare.com`), DNSSEC w OVH wyłączony. Rekordy parkingu i poczty OVH usunięte.
+- Email Routing włączony (MX, SPF, DKIM Cloudflare). Adres docelowy: alicjalukaszyktrener@gmail.com (wymaga kliknięcia linku weryfikacyjnego), reguła `kontakt@fizjoala.pl` → ten adres.
+- Formularze: Apps Script `/exec` wpisany w `site/assets/main.js`.
+- Środowisko Claude Code `fizjoala`: token API Cloudflare (konto + wszystkie strefy, Edit) zapisany jako sekret sieciowy.
