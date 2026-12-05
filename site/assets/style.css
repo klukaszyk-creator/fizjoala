@@ -233,3 +233,13 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 .cta-box p.t{font:500 24px/1.2 Fraunces,serif;font-variation-settings:"SOFT" 100}
 .cta-box .btn{justify-self:start}
 .meta{color:var(--muted);font-size:15px}
+
+/* reelsy odtwarzane na stronie (osadzenie Instagrama w okienku) */
+.reel-box{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:min(420px,94vw);overflow:visible}
+.reel-box::backdrop{background:rgba(30,20,16,.78)}
+.reel-box[open]{animation:rise 220ms var(--ease-out) both}
+.reel-frame{background:#fff;border-radius:18px;overflow:hidden;height:min(78vh,740px)}
+.reel-frame iframe{display:block;width:100%;height:100%;border:0}
+.reel-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px}
+.reel-bar a{color:#F4ECE2;font-weight:500;font-size:15px}
+@media (prefers-reduced-motion:reduce){.reel-box[open]{animation:none}}

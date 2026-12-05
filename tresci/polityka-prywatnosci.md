@@ -1,6 +1,6 @@
 ---
 tytul: Polityka prywatności
-aktualizacja: 2026-12-04
+aktualizacja: 2026-12-05
 ---
 
 ## Administrator danych
@@ -36,4 +36,4 @@ Podanie danych jest dobrowolne, ale bez imienia i numeru telefonu nie będę mog
 
 ## Pliki cookies i statystyki
 
-Strona nie używa plików cookies do śledzenia ani reklam. Nie korzystam z Google Analytics ani pikseli reklamowych. Filmy z Instagrama otwierają się na stronie Instagrama, a mapa w Google Maps. Tam obowiązują zasady prywatności tych serwisów.
+Strona nie używa plików cookies do śledzenia ani reklam. Nie korzystam z Google Analytics ani pikseli reklamowych. Filmy z Instagrama (reelsy) odtwarzają się w okienku na stronie dopiero po kliknięciu. Wtedy treść ładuje Instagram (Meta Platforms Ireland Ltd.), który może zapisać własne pliki cookies zgodnie ze swoimi zasadami prywatności. Dopóki nie klikniesz filmu, strona nie łączy się z Instagramem. Mapa otwiera się w Google Maps, gdzie obowiązują zasady prywatności Google.

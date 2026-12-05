@@ -139,3 +139,32 @@ if (news) {
     }
   });
 }
+
+// Reelsy: odtwarzanie na stronie w okienku (Instagram ładuje się dopiero po kliknięciu)
+const reelBox = $("#reelBox");
+if (reelBox && typeof reelBox.showModal === "function") {
+  const ramka = $(".reel-frame", reelBox);
+  const ig = $("#reelIg");
+  let ostatni = null;
+  const zamknij = () => reelBox.close();
+  reelBox.addEventListener("close", () => {
+    ramka.innerHTML = ""; // zatrzymuje film
+    if (ostatni) ostatni.focus();
+  });
+  $("#reelClose").addEventListener("click", zamknij);
+  reelBox.addEventListener("click", (e) => { if (e.target === reelBox) zamknij(); });
+  document.querySelectorAll("[data-reel]").forEach((a) =>
+    a.addEventListener("click", (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return; // nowa karta: zostaw link
+      e.preventDefault();
+      ostatni = a;
+      ig.href = a.href;
+      const f = document.createElement("iframe");
+      f.src = `https://www.instagram.com/reel/${encodeURIComponent(a.dataset.reel)}/embed/`;
+      f.title = a.querySelector(".cap").firstChild.textContent.trim();
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.setAttribute("allowfullscreen", "");
+      ramka.replaceChildren(f);
+      reelBox.showModal();
+    }));
+}

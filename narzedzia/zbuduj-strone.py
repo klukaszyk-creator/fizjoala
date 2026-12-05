@@ -28,7 +28,7 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 TRESCI = REPO / "tresci"
 SITE = REPO / "site"
 DOMENA = "https://fizjoala.pl"
-WERSJA = "2"  # wersja CSS/JS: podbij po zmianie style.css lub main.js
+WERSJA = "3"  # wersja CSS/JS: podbij po zmianie style.css lub main.js
 DZIS = datetime.date.today().isoformat()
 
 MIESIACE = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca",
