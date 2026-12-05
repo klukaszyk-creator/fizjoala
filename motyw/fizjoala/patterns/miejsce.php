@@ -27,7 +27,7 @@
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"className":"is-style-pudrowy"} -->
-<div class="wp-block-button is-style-pudrowy"><a class="wp-block-button__link wp-element-button" href="https://www.google.com/maps/search/?api=1&amp;query=CorePlace+Wa%C5%82brzyska+5+Pozna%C5%84" target="_blank" rel="noreferrer noopener">Wyznacz trasę ↗</a></div>
+<div class="wp-block-button is-style-pudrowy"><a class="wp-block-button__link wp-element-button" href="https://maps.app.goo.gl/ggwNgqibQYePCYnh7" target="_blank" rel="noreferrer noopener">Wyznacz trasę ↗</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
