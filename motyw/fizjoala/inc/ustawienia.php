@@ -17,7 +17,7 @@ function fa_domyslne() {
 		'studio_nazwa'      => 'CorePlace Studio Treningowe',
 		'studio_strona'     => 'https://coreplace.pl/',
 		'studio_ulica'      => 'ul. Wałbrzyska 5/28',
-		'studio_kod'        => '',
+		'studio_kod'        => '60-198',
 		'studio_miasto'     => 'Poznań',
 		'studio_dzielnica'  => 'Marcelin',
 		'fitssey'           => 'https://app.fitssey.com/coreplace/frontoffice',
