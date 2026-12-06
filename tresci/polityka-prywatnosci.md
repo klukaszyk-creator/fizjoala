@@ -1,11 +1,11 @@
 ---
 tytul: Polityka prywatności
-aktualizacja: 2026-12-05
+aktualizacja: 2026-12-06
 ---
 
 ## Administrator danych
 
-Administratorem Twoich danych osobowych jest **Alicja Łukaszyk**, prowadząca działalność gospodarczą pod adresem ul. Jeleniogórska 1/3c lok. 131, 60-178 Poznań, NIP 7792567765 (dalej: „ja”). Kontakt w sprawie danych: [kontakt@fizjoala.pl](mailto:kontakt@fizjoala.pl), tel. 512 339 826.
+Administratorem Twoich danych osobowych jest **Alicja Łukaszyk**, prowadząca działalność gospodarczą pod adresem ul. Jeleniogórska 1/3c lok. 131, 60-178 Poznań, NIP 7792567765 (dalej: „ja”). Kontakt w sprawie danych: [kontakt@fizjoala.pl](mailto:kontakt@fizjoala.pl), tel. 665 664 854.
 
 ## Jakie dane zbieram i po co
 

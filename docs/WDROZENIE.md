@@ -108,7 +108,7 @@ Odpowiadanie „jako kontakt@fizjoala.pl” z Gmaila: Gmail → Ustawienia → K
 1. **business.google.com** → Dodaj firmę → nazwa: **FizjoAla — Alicja Łukaszyk** (lub „Alicja Łukaszyk Fizjoterapia i trening”).
 2. Kategoria główna: **Fizjoterapeuta**; dodatkowe: **Trener osobisty**.
 3. Lokalizacja: **tak**, adres studia: ul. Wałbrzyska 5/28, Poznań. (Jeśli CorePlace ma już swój profil pod tym adresem, to w porządku: to inna firma w tym samym miejscu.)
-4. Telefon 512 339 826, strona `https://fizjoala.pl`.
+4. Telefon 665 664 854, strona `https://fizjoala.pl`.
 5. Weryfikacja: Google zwykle prosi o krótkie nagranie wideo (szyld/wejście, wnętrze studia, Ala przy pracy) albo kartkę pocztą.
 6. Po weryfikacji: godziny, zdjęcia (z folderu `site/img/`), opis, usługi z cenami (250 zł / 360 zł).
 

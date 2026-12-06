@@ -28,7 +28,7 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 TRESCI = REPO / "tresci"
 SITE = REPO / "site"
 DOMENA = "https://fizjoala.pl"
-WERSJA = "4"  # wersja CSS/JS: podbij po zmianie style.css lub main.js
+WERSJA = "5"  # wersja CSS/JS: podbij po zmianie style.css lub main.js
 DZIS = datetime.date.today().isoformat()
 
 MIESIACE = ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca",
@@ -130,7 +130,7 @@ def strona(tytul, opis, url, tresc, extra_head="", noindex=False, aktywny=""):
 <footer>
  <div class="wrap">
   <div><a class="logo" href="/">Fizjo<em>Ala</em></a><p style="margin-top:12px">Trening w ciąży i po porodzie, Poznań.</p></div>
-  <div><b><a href="https://coreplace.pl/" target="_blank" rel="noopener" style="color:inherit">CorePlace Studio Treningowe</a></b>ul. Wałbrzyska 5/28, 60-198 Poznań (Marcelin)<br><a href="tel:+48512339826">tel. 512 339 826</a></div>
+  <div><b><a href="https://coreplace.pl/" target="_blank" rel="noopener" style="color:inherit">CorePlace Studio Treningowe</a></b>ul. Wałbrzyska 5/28, 60-198 Poznań (Marcelin)<br><a href="tel:+48665664854">tel. 665 664 854</a></div>
   <div><b>Instagram</b><a href="https://www.instagram.com/mamanafizjo/" target="_blank" rel="noopener">@mamanafizjo</a></div>
   <div><b>Kontakt</b><a href="mailto:kontakt@fizjoala.pl">kontakt@fizjoala.pl</a><br><a href="/blog/">Blog</a></div>
  </div>

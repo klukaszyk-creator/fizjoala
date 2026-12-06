@@ -108,7 +108,7 @@ if (ask) {
       ask.reset();
       komunikat(status, `Dziękuję, ${imie}! Odezwę się w ciągu 1–2 dni, żeby ustalić termin.`, true);
     } catch {
-      komunikat(status, "Nie udało się wysłać. Spróbuj ponownie, zadzwoń (512 339 826) albo napisz na kontakt@fizjoala.pl.", false);
+      komunikat(status, "Nie udało się wysłać. Spróbuj ponownie, zadzwoń (665 664 854) albo napisz na kontakt@fizjoala.pl.", false);
     } finally {
       button.disabled = false;
       button.textContent = ETYKIETA;

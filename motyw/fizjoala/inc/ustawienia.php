@@ -13,7 +13,7 @@ defined( 'ABSPATH' ) || exit;
 function fa_domyslne() {
 	return array(
 		'email_powiadomien' => 'alicjalukaszyktrener@gmail.com',
-		'telefon'           => '512 339 826',
+		'telefon'           => '665 664 854',
 		'studio_nazwa'      => 'CorePlace Studio Treningowe',
 		'studio_strona'     => 'https://coreplace.pl/',
 		'studio_ulica'      => 'ul. Wałbrzyska 5/28',
